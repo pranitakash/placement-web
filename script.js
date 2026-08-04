@@ -231,6 +231,15 @@ function closeConfirmedModal() {
   hideModal('confirmedModal');
 }
 
+function showInvoiceModal() {
+  hideModal('confirmedModal');
+  setTimeout(() => showModal('invoiceModal'), 200);
+}
+
+function closeInvoiceModal() {
+  hideModal('invoiceModal');
+}
+
 function goBackToMethods() {
   hideAllModals();
   setTimeout(() => showModal('paymentMethodModal'), 200);

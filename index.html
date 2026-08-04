@@ -496,7 +496,23 @@
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
         <span>Check your inbox and spam folder</span>
       </div>
-      <button class="btn-modal-primary btn-confirmed-done" onclick="closeConfirmedModal()">Got it</button>
+      <button class="btn-modal-primary btn-confirmed-done" onclick="showInvoiceModal()">Got it</button>
+    </div>
+  </div>
+
+  <!-- ===================== INVOICE MODAL ===================== -->
+  <div class="modal-overlay" id="invoiceModal">
+    <div class="modal-content confirmed-modal">
+      <div class="confirmed-animation">
+        <div class="confirmed-circle" style="background: linear-gradient(135deg, #10b981, #059669);">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+      </div>
+      <h3 class="confirmed-title" style="color: #059669;">Payment Completed!</h3>
+      <p class="confirmed-text" style="margin-top: 16px;">You will receive the invoice within 1 hour on your email.</p>
+      <button class="btn-modal-primary btn-confirmed-done" onclick="closeInvoiceModal()">Close</button>
     </div>
   </div>
 
